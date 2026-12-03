@@ -1,0 +1,18 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "birdalbum/bird-of-the-day",
+	"version": "1.0.0",
+	"title": "Bird of the Day",
+	"category": "widgets",
+	"icon": "format-image",
+	"description": "Today's bird from Bird Album: an AI-generated illustration and the bird's name.",
+	"keywords": [ "bird", "nature", "daily" ],
+	"textdomain": "bird-of-the-day-by-bird-album",
+	"attributes": {
+		"lang": { "type": "string", "default": "" },
+		"theme": { "type": "string", "default": "auto" }
+	},
+	"supports": { "html": false, "align": [ "left", "center", "right" ] },
+	"editorScript": "file:./index.js"
+}
